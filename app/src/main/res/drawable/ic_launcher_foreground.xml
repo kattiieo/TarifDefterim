@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aşçı şapkalı, gülümseyen tarif defteri -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- defter gölgesi -->
+    <path
+        android:fillColor="#334E7A2C"
+        android:pathData="M44,47 h26 a6,6 0 0 1 6,6 v26 a6,6 0 0 1 -6,6 h-26 a6,6 0 0 1 -6,-6 v-26 a6,6 0 0 1 6,-6 z" />
+
+    <!-- defter sayfası -->
+    <path
+        android:fillColor="#FFF9EC"
+        android:pathData="M42,44 h26 a6,6 0 0 1 6,6 v26 a6,6 0 0 1 -6,6 h-26 a6,6 0 0 1 -6,-6 v-26 a6,6 0 0 1 6,-6 z" />
+
+    <!-- yeşil sırt -->
+    <path
+        android:fillColor="#8DBA5E"
+        android:pathData="M42,44 h3 v38 h-3 a6,6 0 0 1 -6,-6 v-26 a6,6 0 0 1 6,-6 z" />
+
+    <!-- spiral halkalar -->
+    <path
+        android:fillColor="#FFF9EC"
+        android:pathData="M39.2,52 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 M39.2,60 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 M39.2,68 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 M39.2,76 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+
+    <!-- defter çerçevesi -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4E7A2C"
+        android:strokeWidth="2.4"
+        android:pathData="M42,44 h26 a6,6 0 0 1 6,6 v26 a6,6 0 0 1 -6,6 h-26 a6,6 0 0 1 -6,-6 v-26 a6,6 0 0 1 6,-6 z M45,44 v38" />
+
+    <!-- yanaklar -->
+    <path
+        android:fillColor="#F5A7AE"
+        android:pathData="M48.4,67 a2.6,1.7 0 1,0 5.2,0 a2.6,1.7 0 1,0 -5.2,0 M65.4,67 a2.6,1.7 0 1,0 5.2,0 a2.6,1.7 0 1,0 -5.2,0" />
+
+    <!-- gözler -->
+    <path
+        android:fillColor="#2F3A28"
+        android:pathData="M52.3,62 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 M62.1,62 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54.6,61.1 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0 M64.4,61.1 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0" />
+
+    <!-- gülümseme -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2F3A28"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M56.4,67.4 Q59.5,71 62.6,67.4" />
+
+    <!-- minik kalp -->
+    <path
+        android:fillColor="#E8697A"
+        android:pathData="M69,79.5 C66.2,77.6 64.8,76.2 64.8,74.7 A2.1,2.1 0 0 1 69,73.9 A2.1,2.1 0 0 1 73.2,74.7 C73.2,76.2 71.8,77.6 69,79.5 Z" />
+
+    <!-- aşçı şapkası: önce koyu çerçeve, sonra beyaz kabarıklar -->
+    <path
+        android:fillColor="#4E7A2C"
+        android:pathData="M41.8,36 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0 M47.6,31.5 a8.7,8.7 0 1,0 17.4,0 a8.7,8.7 0 1,0 -17.4,0 M54.8,36 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,36 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M48.8,31.5 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 M56,36 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- şapka bandı -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4E7A2C"
+        android:strokeWidth="2.4"
+        android:pathData="M47.5,39 h16 a1.5,1.5 0 0 1 1.5,1.5 v4 a1.5,1.5 0 0 1 -1.5,1.5 h-16 a1.5,1.5 0 0 1 -1.5,-1.5 v-4 a1.5,1.5 0 0 1 1.5,-1.5 z" />
+</vector>
